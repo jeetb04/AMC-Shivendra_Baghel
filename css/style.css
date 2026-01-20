@@ -1,0 +1,223 @@
+/* ================================
+   GLOBAL RESET
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  overflow-x: hidden;
+}
+
+/* ================================
+   LOADER
+================================ */
+#loader {
+  position: fixed;
+  inset: 0;
+  background: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.loader-circle {
+  width: 50px;
+  height: 50px;
+  border: 4px solid #f59e0b;
+  border-top: 4px solid transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ================================
+   HEADER / NAVBAR
+================================ */
+header {
+  background: linear-gradient(135deg, #0f766e, #0f172a);
+  color: white;
+  padding: 30px 50px;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+nav a {
+  color: #e5e7eb;
+  margin-right: 20px;
+  text-decoration: none;
+  position: relative;
+  font-weight: 500;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background: #f59e0b;
+  transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* ================================
+   MAIN SECTIONS
+================================ */
+main {
+  padding: 80px 60px;
+}
+
+section {
+  margin-bottom: 120px;
+}
+
+/* ================================
+   SCROLL ANIMATION BASE
+================================ */
+.reveal {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 0.9s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================================
+   HEADINGS
+================================ */
+h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: #0f766e;
+}
+
+p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #334155;
+}
+
+/* ================================
+   BUTTONS
+================================ */
+button,
+.btn {
+  background: #0f766e;
+  color: white;
+  border: none;
+  padding: 12px 26px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+button:hover,
+.btn:hover {
+  background: #f59e0b;
+  transform: translateY(-2px);
+}
+
+/* ================================
+   FORMS
+================================ */
+form {
+  max-width: 420px;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  border: 1px solid #cbd5f5;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+textarea {
+  resize: none;
+}
+
+/* ================================
+   FOOTER
+================================ */
+footer {
+  background: #0f172a;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
+/* ================================
+   LAYOUT REFINEMENTS
+================================ */
+
+main {
+  max-width: 1100px;
+  margin: auto;
+}
+
+section {
+  margin-bottom: 80px;
+}
+
+.reveal p {
+  max-width: 700px;
+}
+
+/* Center forms nicely */
+form {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Improve lists in services */
+.reveal-group p {
+  background: #f1f5f9;
+  padding: 14px 18px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+a.btn {
+  display: inline-block;
+  text-decoration: none;
+  margin-top: 20px;
+}
+header {
+  margin-bottom: 60px;
+}
+
+nav {
+  margin-top: 10px;
+}
